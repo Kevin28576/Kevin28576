@@ -40,7 +40,7 @@ Most large projects stay closed-source; this profile collects what I've open-sou
 <tr><td width="100%">
 
 I run **CloudXact Studio**, a small independent workshop. My main focus is backend and
-API design (JS / TS) — Discord bots, REST APIs, and website backends — and I also dabble
+API design (JS / TS): Discord bots, REST APIs, and website backends, and I also dabble
 in AI/NLP training and embedded hardware on the side, though backend is where I spend most
 of my time and am most comfortable. Most of what I build stays private or proprietary; this
 account mainly holds projects I've open-sourced, or archived to keep a record.
@@ -48,7 +48,7 @@ account mainly holds projects I've open-sourced, or archived to keep a record.
 I'm about to start university, so I'll have less time to build for a while, but the studio
 keeps running.
 
-If you want to talk about a project, email is the fastest way to reach me — Discord works
+If you want to talk about a project, email is the fastest way to reach me; Discord works
 too, but I check email first.
 
 </td></tr>
@@ -97,14 +97,14 @@ too, but I check email first.
 <img src="https://img.shields.io/codefactor/grade/github/Kevin28576/one_hand_keyboard?style=for-the-badge&logo=codefactor&color=0EA5E9" />
 </td>
 <td align="center">
-<a href="https://github.com/Kevin28576/Vault3">
+<a href="https://github.com/Kevin28576/fanuc">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=Vault3&theme=github_dark&border_radius=10&show_owner=true" />
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=Vault3&theme=default&border_radius=10&show_owner=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=fanuc&theme=github_dark&border_radius=10&show_owner=true" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=fanuc&theme=default&border_radius=10&show_owner=true" />
   </picture>
 </a>
 <br>
-<img src="https://img.shields.io/codefactor/grade/github/Kevin28576/Vault3?style=for-the-badge&logo=codefactor&color=0EA5E9" />
+<img src="https://codecov.io/gh/Kevin28576/fanuc/branch/main/graph/badge.svg?style=for-the-badge" />
 </td>
 </tr>
 </table>
