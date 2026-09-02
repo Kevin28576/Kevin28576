@@ -65,14 +65,14 @@ too, but I check email first.
 <table width="100%">
 <tr>
 <td align="center">
-<a href="https://github.com/Kevin28576/ServerAPI">
+<a href="https://github.com/Kevin28576/fanuc">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=ServerAPI&theme=github_dark&border_radius=10&show_owner=true" />
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=ServerAPI&theme=default&border_radius=10&show_owner=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=fanuc&theme=github_dark&border_radius=10&show_owner=true" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=fanuc&theme=default&border_radius=10&show_owner=true" />
   </picture>
 </a>
 <br>
-<img src="https://img.shields.io/codefactor/grade/github/Kevin28576/ServerAPI?style=for-the-badge&logo=codefactor&color=0EA5E9" />
+<img src="https://codecov.io/gh/Kevin28576/fanuc/branch/main/graph/badge.svg?style=for-the-badge" />
 </td>
 <td align="center">
 <a href="https://github.com/Kevin28576/shion_ai">
@@ -97,14 +97,14 @@ too, but I check email first.
 <img src="https://img.shields.io/codefactor/grade/github/Kevin28576/one_hand_keyboard?style=for-the-badge&logo=codefactor&color=0EA5E9" />
 </td>
 <td align="center">
-<a href="https://github.com/Kevin28576/fanuc">
+<a href="https://github.com/Kevin28576/ServerAPI">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=fanuc&theme=github_dark&border_radius=10&show_owner=true" />
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=fanuc&theme=default&border_radius=10&show_owner=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=ServerAPI&theme=github_dark&border_radius=10&show_owner=true" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Kevin28576&repo=ServerAPI&theme=default&border_radius=10&show_owner=true" />
   </picture>
 </a>
 <br>
-<img src="https://codecov.io/gh/Kevin28576/fanuc/branch/main/graph/badge.svg?style=for-the-badge" />
+<img src="https://img.shields.io/codefactor/grade/github/Kevin28576/ServerAPI?style=for-the-badge&logo=codefactor&color=0EA5E9" />
 </td>
 </tr>
 </table>
