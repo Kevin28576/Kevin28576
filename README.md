@@ -72,6 +72,7 @@ too, but I check email first.
   </picture>
 </a>
 <br>
+<img src="https://img.shields.io/codefactor/grade/github/Kevin28576/fanuc?style=for-the-badge&logo=codefactor&color=0EA5E9" />
 <img src="https://codecov.io/gh/Kevin28576/fanuc/branch/main/graph/badge.svg?style=for-the-badge" />
 </td>
 <td align="center">
