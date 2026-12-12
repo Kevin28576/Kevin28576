@@ -186,10 +186,7 @@ too, but I check email first.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://heatmap.shymike.dev?id=62043&timezone=Asia%2FTaipei&labels=true&theme=catppuccin_dark" />
-  <img src="https://heatmap.shymike.dev?id=62043&timezone=Asia%2FTaipei&labels=true&theme=catppuccin_light" width="100%" />
-</picture>
+<img src="https://ghchart.rshah.org/0EA5E9/Kevin28576" alt="GitHub contributions" width="100%" />
 
 </div>
 
