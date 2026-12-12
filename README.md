@@ -186,7 +186,10 @@ too, but I check email first.
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/0EA5E9/Kevin28576" alt="GitHub contributions" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg" />
+  <img src="assets/heatmap-light.svg" alt="GitHub contributions" width="100%" />
+</picture>
 
 </div>
 
