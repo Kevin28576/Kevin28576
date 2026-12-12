@@ -186,10 +186,8 @@ too, but I check email first.
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg" />
-  <img src="assets/heatmap-light.svg" alt="GitHub contributions" width="100%" />
-</picture>
+<img src="assets/heatmap-dark.svg#gh-dark-mode-only" alt="GitHub contributions" width="100%" />
+<img src="assets/heatmap-light.svg#gh-light-mode-only" alt="GitHub contributions" width="100%" />
 
 </div>
 
