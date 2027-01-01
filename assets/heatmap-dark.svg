@@ -384,6 +384,7 @@
 <rect x="706" y="46" width="10" height="10" rx="2" fill="#0c4a6e"><title>2026-12-29: 8</title></rect>
 <rect x="706" y="59" width="10" height="10" rx="2" fill="#161b22"><title>2026-12-30: 0</title></rect>
 <rect x="706" y="72" width="10" height="10" rx="2" fill="#161b22"><title>2026-12-31: 0</title></rect>
+<rect x="706" y="85" width="10" height="10" rx="2" fill="#161b22"><title>2027-01-01: 0</title></rect>
 <text x="594" y="128">Less</text>
 <rect x="624" y="119" width="10" height="10" rx="2" fill="#161b22"/>
 <rect x="637" y="119" width="10" height="10" rx="2" fill="#0c4a6e"/>
